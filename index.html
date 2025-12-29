@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Marketplace</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #121212; color: white; text-align: center; margin: 0; padding: 20px; }
+        .header { background: linear-gradient(45deg, #6200ea, #03dac6); padding: 30px; border-radius: 20px; margin-bottom: 30px; }
+        .container { display: flex; flex-direction: column; gap: 20px; }
+        .btn-card { background: #1e1e1e; padding: 25px; border-radius: 15px; border: 1px solid #333; cursor: pointer; }
+        .btn-worker { color: #03dac6; font-size: 20px; font-weight: bold; }
+        .btn-buyer { color: #bb86fc; font-size: 20px; font-weight: bold; }
+        p { color: #aaa; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Micro-Job Marketplace</h1>
+        <p>সঠিক মানুষের সাথে সঠিক কাজ</p>
+    </div>
+    <div class="container">
+        <div class="btn-card" onclick="alert('রেজিস্ট্রেশন করুন এবং কাজ শুরু করুন!')">
+            <div class="btn-worker">🛠 আমি কাজ করতে চাই (Worker)</div>
+            <p>ছোট ছোট টাস্ক পূরণ করে ইনকাম করুন</p>
+        </div>
+        <div class="btn-card" onclick="alert('আপনার কাজের বিবরণ দিন, আমরা কর্মী দেব!')">
+            <div class="btn-buyer">💼 আমি কাজ দিতে চাই (Buyer)</div>
+            <p>আপনার সার্ভিস প্রোমোট বা আউটসোর্স করুন</p>
+        </div>
+    </div>
+</body>
+</html>
